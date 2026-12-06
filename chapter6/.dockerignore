@@ -1,0 +1,8 @@
+# Este es el archivo .dockerignore para capitulo 6
+.gitignore
+
+README.md
+
+*.DS_Store/
+
+**/__pycache__
